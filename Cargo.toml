@@ -69,7 +69,7 @@ rayon = "1.12.0"
 serde = { version = "1", features = ["rc"] }
 serde_derive = "1"
 serde_json = "1.0"
-simd-csv = { git = "https://github.com/medialab/simd-csv", rev = "cc3624ec", features = ["str"] }
+simd-csv = { version = "0.19.0", features = ["str"] }
 tokenizers = "0.23.2"
 whichlang = { git = "https://github.com/medialab/whichlang", rev = "92591fa2" }
 zstd = "0.14.0"

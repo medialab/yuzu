@@ -2115,8 +2115,9 @@ checksum = "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
 
 [[package]]
 name = "simd-csv"
-version = "0.17.0"
-source = "git+https://github.com/medialab/simd-csv?rev=cc3624ec#cc3624ec6e7f14b59b12b00e7d90576f90d0cfe6"
+version = "0.19.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1baec7903b952a258ac20c442b14b56eee3501e1f827c6611ac269d729f926c0"
 dependencies = [
  "memchr",
  "simdutf8",
